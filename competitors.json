@@ -1,0 +1,10 @@
+{
+  "pages": [
+    { "company": "Instantly", "page": "pricing", "url": "https://instantly.ai/pricing" },
+    { "company": "Smartlead", "page": "pricing", "url": "https://www.smartlead.ai/pricing" },
+    { "company": "Lemlist", "page": "pricing", "url": "https://www.lemlist.com/pricing" },
+    { "company": "Apollo", "page": "pricing", "url": "https://www.apollo.io/pricing" },
+    { "company": "Saleshandy", "page": "pricing", "url": "https://www.saleshandy.com/pricing/" },
+    { "company": "Reply", "page": "pricing", "url": "https://reply.io/pricing/" }
+  ]
+}

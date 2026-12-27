@@ -1,0 +1,603 @@
+{
+ "signals": [
+  {
+   "kind": "title",
+   "where": "",
+   "text": "Smartlead Pricing: Cold Email Plans from $39/Month"
+  },
+  {
+   "kind": "headline",
+   "where": "h1",
+   "text": "Try for free and pick a plan later"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "SmartServices"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Choose your growth plan"
+  },
+  {
+   "kind": "price",
+   "where": "Choose your growth plan",
+   "text": "$59"
+  },
+  {
+   "kind": "price",
+   "where": "Choose your growth plan",
+   "text": "2K $59/mo"
+  },
+  {
+   "kind": "price",
+   "where": "Choose your growth plan",
+   "text": "Base 6K 2K $59/m Pro 90K 30K $59/m Smart 150K 50K FREE Prime 500K 170K FREE"
+  },
+  {
+   "kind": "price",
+   "where": "Choose your growth plan",
+   "text": "2K $59/m"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$39"
+  },
+  {
+   "kind": "price",
+   "where": "$39",
+   "text": "Add-on $59"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$94"
+  },
+  {
+   "kind": "price",
+   "where": "$94",
+   "text": "Add-on $59"
+  },
+  {
+   "kind": "price",
+   "where": "$94",
+   "text": "Add-on @$39"
+  },
+  {
+   "kind": "price",
+   "where": "$94",
+   "text": "Add-on @$29"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$174"
+  },
+  {
+   "kind": "price",
+   "where": "$174",
+   "text": "Add-on @$39"
+  },
+  {
+   "kind": "price",
+   "where": "$174",
+   "text": "Add-on @$29"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$379"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$32"
+  },
+  {
+   "kind": "price",
+   "where": "$32",
+   "text": "Add-on $59"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$78"
+  },
+  {
+   "kind": "price",
+   "where": "$78",
+   "text": "Add-on $59"
+  },
+  {
+   "kind": "price",
+   "where": "$78",
+   "text": "Add-on @$39"
+  },
+  {
+   "kind": "price",
+   "where": "$78",
+   "text": "Add-on @$29"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$144"
+  },
+  {
+   "kind": "price",
+   "where": "$144",
+   "text": "Add-on @$39"
+  },
+  {
+   "kind": "price",
+   "where": "$144",
+   "text": "Add-on @$29"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$315"
+  },
+  {
+   "kind": "price",
+   "where": "$78",
+   "text": "Add-on $39"
+  },
+  {
+   "kind": "price",
+   "where": "$78",
+   "text": "Add-on $29"
+  },
+  {
+   "kind": "price",
+   "where": "$144",
+   "text": "Add-on $39"
+  },
+  {
+   "kind": "price",
+   "where": "$144",
+   "text": "Add-on $29"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Explore our value added features"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "SmartSenders"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$13/domain/year"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$4.5/mailbox/month"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$16/domain/year"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$5/mailbox/month"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$19/domain/year"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$3.99/mailbox/month"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$18/domain/year"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$9/mailbox/month"
+  },
+  {
+   "kind": "price",
+   "where": "SmartSenders",
+   "text": "$4.2/mailbox/month"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "SmartDelivery"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$49"
+  },
+  {
+   "kind": "price",
+   "where": "",
+   "text": "$599"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "SmartDialer"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Voice Calling Plans"
+  },
+  {
+   "kind": "price",
+   "where": "Voice Calling Plans",
+   "text": "$9.00"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "Email Verification"
+  },
+  {
+   "kind": "price",
+   "where": "Email Verification",
+   "text": "$32.00"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "SmartServers"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Those who trusted us, hear it from them."
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "Ethan Chamish"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "David Walsh"
+  },
+  {
+   "kind": "headline",
+   "where": "h3",
+   "text": "Preeti Malik"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Let’s build your intelligent enterprise outreach engine"
+  },
+  {
+   "kind": "headline",
+   "where": "h2",
+   "text": "Frequently asked questions"
+  },
+  {
+   "kind": "price",
+   "where": "Frequently asked questions",
+   "text": "Smartlead offers four plans: Base at $39/month, Pro at $94/month, Unlimited Smart at $174/month (most popular), and Unli…"
+  },
+  {
+   "kind": "price",
+   "where": "Frequently asked questions",
+   "text": "…telabeling is available as an add-on at $29/month per client workspace. The whitelabelling lets agencies brand the platf…"
+  }
+ ],
+ "wording": [
+  "0006753794",
+  "017a28944f",
+  "038b0548c0",
+  "0567199d93",
+  "05aaad309f",
+  "067c879149",
+  "06b71951bc",
+  "06c5a830d5",
+  "06dc4bd855",
+  "076e0331e1",
+  "098f7c84a4",
+  "0a804c662a",
+  "0ae69e4d6a",
+  "0b47cc30a5",
+  "0b8eb8c0b8",
+  "0c17d22a1e",
+  "0c77d08b3a",
+  "0fc25e292c",
+  "119e816230",
+  "11dde17d6c",
+  "1209ddc326",
+  "13564d48a7",
+  "144e8c989c",
+  "1454054c7d",
+  "16b321f8ba",
+  "173877b81a",
+  "17c207b09e",
+  "181263ad59",
+  "184d9c8b5b",
+  "18e54be464",
+  "18fdd549b2",
+  "191e5fceff",
+  "19f1fa5ec9",
+  "1a54d5ffe9",
+  "1a5c36d2d0",
+  "1a84f433cc",
+  "1a92d5ce7a",
+  "1a977877f5",
+  "1adae114b7",
+  "1aedeef63a",
+  "1b04856a4a",
+  "1b0a7031bf",
+  "1d047c9373",
+  "1d0de83f5b",
+  "1e7db05134",
+  "20f22d9340",
+  "222e7f3408",
+  "242a380723",
+  "245c108762",
+  "259d047b84",
+  "2862f92d90",
+  "2878944ead",
+  "2886132ded",
+  "28fcca95e5",
+  "29ef4365af",
+  "2a18125663",
+  "2bfd5bbc45",
+  "2c4e99d072",
+  "2cdfe7cbe6",
+  "2ce8d3deab",
+  "2d94b213a4",
+  "2da7aa1e28",
+  "2f789bd5bf",
+  "323fb4d2e4",
+  "3355c07351",
+  "354f7c71d2",
+  "3632f1da21",
+  "36575d819a",
+  "371ff5360b",
+  "37624f2a09",
+  "377bdee4e4",
+  "3a882a6f53",
+  "3a993ef4c0",
+  "3b59360744",
+  "3b8797f648",
+  "3d0990c373",
+  "3d4e4e2de0",
+  "3eafffb44e",
+  "3f7ad4a6c1",
+  "3fbe5ed156",
+  "41165bb42c",
+  "412ef2fafa",
+  "42c21bd229",
+  "43d49f4c33",
+  "43f9c441aa",
+  "448518c563",
+  "44d78b7156",
+  "46743c4036",
+  "46fe616dd8",
+  "4762d02325",
+  "48721a4117",
+  "490c68e37c",
+  "49561e389d",
+  "4aaf0deffe",
+  "4c1e682610",
+  "4d0214fed9",
+  "4edc8bfafc",
+  "4f9a61f4e2",
+  "4fca7b5040",
+  "53457a7523",
+  "545fab8e6a",
+  "55a979927b",
+  "5697d03dae",
+  "56bf2d7095",
+  "571eec9c52",
+  "59243f7c9e",
+  "5998a2dd6c",
+  "5c2bd9d147",
+  "5de43ad81a",
+  "5feceb66ff",
+  "61070e039a",
+  "6365e6fb3c",
+  "636ddf0054",
+  "64281e92f1",
+  "6433024c22",
+  "64cbab1f2c",
+  "64eb865a65",
+  "6576414513",
+  "66b06e9965",
+  "674a991770",
+  "693ba9e084",
+  "69434436df",
+  "6b704022af",
+  "6be445e215",
+  "6d30b5ec80",
+  "6e69b59ed3",
+  "7108ea9d8c",
+  "738e6635c2",
+  "74756fef84",
+  "7485700e64",
+  "7535f71eb9",
+  "76b26edb75",
+  "7714cbe4d2",
+  "7851c6eca7",
+  "79cff3cd73",
+  "7b47361aad",
+  "7d04ae1eb0",
+  "7df992c249",
+  "80ae43ac62",
+  "82672c593b",
+  "828bbd161d",
+  "83446bb4ba",
+  "844abd70c7",
+  "84e11eaa00",
+  "85ecf8bd2a",
+  "867350695e",
+  "87457cabb0",
+  "87e998858c",
+  "8933580665",
+  "8a4eb6b53c",
+  "8b317b0c50",
+  "8bb699ef99",
+  "8d8cd546b5",
+  "8e563c10d2",
+  "8e90c659a6",
+  "8f1741b586",
+  "90075c9f16",
+  "900fe12faa",
+  "911ac816d4",
+  "91c2ea5d0b",
+  "91ea942a52",
+  "923687ecee",
+  "933507d275",
+  "934c8122b8",
+  "9380745c7b",
+  "95707562a6",
+  "957b0b8745",
+  "95e821d086",
+  "96bb25d713",
+  "97dd3248de",
+  "9856b7433f",
+  "9acf02bb3b",
+  "9b11f6b707",
+  "9b1995f9db",
+  "9c2f43863f",
+  "9c5b0876c0",
+  "9d6322c1f4",
+  "9e6ad6db21",
+  "a318c24216",
+  "a525f5e54d",
+  "a674d01425",
+  "a774d1cf01",
+  "a7753f6c89",
+  "a77e4599f4",
+  "a830565eab",
+  "a9adc0121f",
+  "a9cc5b754d",
+  "ab477d9ea5",
+  "adcee0df7f",
+  "af4c3610e4",
+  "b02c776ace",
+  "b0503a5718",
+  "b0b20ff1a4",
+  "b15a9242c4",
+  "b1bd7eac62",
+  "b29a97256d",
+  "b35870692e",
+  "b3fe376df3",
+  "b45db2c81b",
+  "b4d0f6770d",
+  "b501e82af1",
+  "b6deca5785",
+  "b72480a642",
+  "b7c733e563",
+  "b89cd8b35d",
+  "b8eeb69ddc",
+  "b905992150",
+  "bc83e39098",
+  "bc8596a47d",
+  "bcf0989b96",
+  "bdc70d4878",
+  "be0492a18c",
+  "beae4de3a6",
+  "c19bd1943c",
+  "c3e9c4887f",
+  "c401bfd296",
+  "c4e6c06036",
+  "c54aacc6c3",
+  "c5572392b3",
+  "c7ec53903b",
+  "c7fef73c15",
+  "c88659607e",
+  "ca183bd37e",
+  "cc9206b44e",
+  "ccfc53fcbd",
+  "ce78afd0e6",
+  "cebb7e8b9d",
+  "d00e03f50f",
+  "d02a9a88e8",
+  "d09801eaf4",
+  "d0d76ef40b",
+  "d17ae0745a",
+  "d2992652a5",
+  "d2a4fe7c60",
+  "d3e3fc1307",
+  "d4ddd6ce6f",
+  "d591a7cb7e",
+  "d7180fca69",
+  "d75fe36553",
+  "d788d6a85d",
+  "d916ee7c61",
+  "d959116ac0",
+  "da9a74597f",
+  "dcbe686b61",
+  "dd226af6b7",
+  "dd84448507",
+  "de25d97df3",
+  "de4743c879",
+  "de88c121a8",
+  "de9d3c4891",
+  "df5a513a4d",
+  "e0e3f6a587",
+  "e15d5f8313",
+  "e2f8590e98",
+  "e4090403ae",
+  "e4fbbb0d08",
+  "e6fd1c1514",
+  "e89b30aa1d",
+  "e9412d432f",
+  "ea0863b7f1",
+  "ea31a04426",
+  "ea93d6a262",
+  "ec0e569664",
+  "ec7df355d3",
+  "edb9a56082",
+  "edea261dc3",
+  "ee3f720375",
+  "eec5d08bc9",
+  "ef3fa96441",
+  "ef69a63d12",
+  "f102986b39",
+  "f1cc4b3849",
+  "f1d222e99e",
+  "f2c0b24fb2",
+  "f3613ac331",
+  "f3859c87f6",
+  "f411a1fb62",
+  "f430979053",
+  "f5895474f1",
+  "f688d5949d",
+  "f6a81775e8",
+  "f76887a403",
+  "f810b66877",
+  "f836bf7b62",
+  "f8b1a22655",
+  "f92c62807f",
+  "f989de47b0",
+  "f9ed956a55",
+  "fa17fccaab",
+  "fa938aa3ff",
+  "fbc565e4a9",
+  "fc0b4e22a7",
+  "fccc742bd6",
+  "ff6d027def",
+  "ff7cdbde53",
+  "ffdd0ce850"
+ ],
+ "read": "2026-12-27T14:40+00:00"
+}
